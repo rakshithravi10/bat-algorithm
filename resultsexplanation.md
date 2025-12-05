@@ -1,0 +1,5 @@
+Hello, my name is Rakshith Ravi and this is a short demonstration of my Bat Algorithm implementation for the internship task.
+My Python code follows Yang’s original Bat Algorithm: I implemented frequency-based velocity updates, position updates, a local random walk around the global best, and adaptive loudness and pulse-rate parameters. The algorithm runs for 350 iterations with 60 bats, and I used a fixed random seed so the results are reproducible.
+Here you can see the convergence plot: the fitness drops quickly in the first few iterations, showing global exploration, and then slowly improves as the bats refine the solution.
+The second figure shows the final positions of the bats in 3D. The clustering indicates that the population has converged to a strong minimum.
+Overall, the algorithm behaves as expected on a complex multimodal landscape, and the outputs match the task requirements. Thank you
