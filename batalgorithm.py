@@ -71,9 +71,7 @@ def bat_algorithm(func, n_bats=60, max_iter=350, fmin=0.0, fmax=2.0, alpha=0.9, 
 
 best, best_f, final_X, final_fitness, history = bat_algorithm(test_function)
 
-print("=======================================")
 print(" BEST SOLUTION FOUND (x, y, z)")
-print("=======================================")
 print(best)
 print("\nBest fitness:", best_f)
 
@@ -105,8 +103,7 @@ plt.show()
 
 
 top_idx = np.argsort(final_fitness)[:5]
-print("\n=======================================")
 print(" TOP 5 FINAL BATS (fitness + position)")
-print("=======================================")
+
 for idx in top_idx:
     print(final_fitness[idx], final_X[idx])
